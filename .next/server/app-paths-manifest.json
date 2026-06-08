@@ -1,0 +1,4 @@
+{
+  "/go/[slug]/route": "app/go/[slug]/route.js",
+  "/page": "app/page.js"
+}

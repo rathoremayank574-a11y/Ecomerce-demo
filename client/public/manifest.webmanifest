@@ -1,0 +1,9 @@
+{
+  "name": "Punjab Fashion",
+  "short_name": "PunjabFashion",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070707",
+  "theme_color": "#9d1b22",
+  "icons": []
+}

@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+:root {
+  --midnight: #0b0b0b;
+  --alabaster: #f9f8f6;
+  --champagne: #d4af37;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--midnight);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(212, 175, 55, 0.11), transparent 30rem),
+    linear-gradient(135deg, #0b0b0b 0%, #14120f 48%, #0b0b0b 100%);
+  color: var(--alabaster);
+}
+
+::selection {
+  background: rgba(212, 175, 55, 0.35);
+  color: var(--alabaster);
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}

@@ -1,0 +1,33 @@
+{
+  "name": "punjab-fashion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ultra-premium affiliate commerce ecosystem for Punjab Fashion.",
+  "scripts": {
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "dev": "next dev",
+    "dev:legacy": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "build": "next build",
+    "build:legacy": "npm run build --prefix client",
+    "start": "next start",
+    "start:legacy": "npm run start --prefix server",
+    "seed": "npm run seed --prefix server"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.1.8",
+    "framer-motion": "^12.15.0",
+    "lucide-react": "^0.511.0",
+    "mongoose": "^8.15.1",
+    "next": "^15.3.3",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.29",
+    "@types/react": "^19.1.6",
+    "@types/react-dom": "^19.1.5",
+    "concurrently": "^9.2.1",
+    "tailwindcss": "^4.1.8",
+    "typescript": "^5.8.3"
+  }
+}
